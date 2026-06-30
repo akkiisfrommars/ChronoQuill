@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChronoQuill</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>ChronoQuill</h1>
+        <p>Define your 'what-if' scenario and watch history unfold dynamically.</p>
+
+        <form id="scenario-form">
+            <h2>Define Your Scenario</h2>
+            <label for="leader">Key Leader/Figure:</label>
+            <input type="text" id="leader" name="leader" value="Emperor Aurelius"><br>
+
+            <label for="nation">Dominant Nation/Empire:</label>
+            <input type="text" id="nation" name="nation" value="Roman Empire"><br>
+
+            <label for="issue">Central Issue/Conflict:</label>
+            <input type="text" id="issue" name="issue" value="Succession Crisis"><br>
+
+            <label for="field">Technological/Scientific Field:</label>
+            <input type="text" id="field" name="field" value="Aqueduct Engineering"><br>
+
+            <label for="region">Geographical Region:</label>
+            <input type="text" id="region" name="region" value="The Mediterranean"><br>
+
+            <label for="location">Specific Location:</label>
+            <input type="text" id="location" name="location" value="Rome"><br>
+
+            <label for="population_group">Affected Population Group:</label>
+            <input type="text" id="population_group" name="population_group" value="Citizens"><br>
+
+            <label for="movement">Social/Cultural Movement:</label>
+            <input type="text" id="movement" name="movement" value="Stoicism"><br>
+
+            <label for="idea">Philosophical Idea:</label>
+            <input type="text" id="idea" name="idea" value="Cosmopolitanism"><br>
+
+            <label for="intellectuals">Intellectuals/Thinkers:</label>
+            <input type="text" id="intellectuals" name="intellectuals" value="Philosophers"><br>
+
+            <label for="nation1">First Nation in Alliance:</label>
+            <input type="text" id="nation1" name="nation1" value="Rome"><br>
+
+            <label for="nation2">Second Nation in Alliance:</label>
+            <input type="text" id="nation2" name="nation2" value="Egypt"><br>
+
+            <label for="resource">Key Resource:</label>
+            <input type="text" id="resource" name="resource" value="Grain"><br>
+
+            <label for="num_events">Number of Events to Generate:</label>
+            <input type="number" id="num_events" name="num_events" value="7" min="3" max="15"><br>
+
+            <button type="submit">Generate Timeline</button>
+        </form>
+
+        <div id="timeline-container">
+            <h2>Generated Timeline</h2>
+            <div id="timeline-events">
+                <!-- Timeline events will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
